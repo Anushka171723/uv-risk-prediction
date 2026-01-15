@@ -1,0 +1,338 @@
+
+Month,State,Latitude,Temperature_C,Humidity_%,WindSpeed_kmph,CloudCover_%,Ozone_DU,UV_Index,UV_Risk
+January,Andhra Pradesh,16.59,30,70,8,25,95,5,Moderate
+February,Andhra Pradesh,16.59,32,65,8,20,100,5.5,Moderate
+March,Andhra Pradesh,16.59,35,60,9,20,110,6.5,High
+April,Andhra Pradesh,16.59,38,55,10,25,120,7,High
+May,Andhra Pradesh,16.59,40,50,12,30,130,7.5,High
+June,Andhra Pradesh,16.59,38,70,10,65,120,6,High
+July,Andhra Pradesh,16.59,35,80,8,85,110,5.5,Moderate
+August,Andhra Pradesh,16.59,34,80,8,80,110,5.3,Moderate
+September,Andhra Pradesh,16.59,35,75,9,70,115,5.8,Moderate
+October,Andhra Pradesh,16.59,34,70,8,50,110,5.2,Moderate
+November,Andhra Pradesh,16.59,32,65,8,40,100,4.5,Moderate
+December,Andhra Pradesh,16.59,30,70,8,25,95,4,Moderate
+January,Arunachal Pradesh,27.1,15,85,6,60,100,2,Low
+February,Arunachal Pradesh,27.1,18,80,6,50,110,2.3,Low
+March,Arunachal Pradesh,27.1,22,75,7,40,120,3,Moderate
+April,Arunachal Pradesh,27.1,25,70,8,30,130,4,Moderate
+May,Arunachal Pradesh,27.1,30,65,9,25,140,5,Moderate
+June,Arunachal Pradesh,27.1,28,80,8,70,130,5.5,Moderate
+July,Arunachal Pradesh,27.1,25,85,7,85,120,5.3,Moderate
+August,Arunachal Pradesh,27.1,24,85,7,80,120,5.2,Moderate
+September,Arunachal Pradesh,27.1,26,80,7,70,125,4.8,Moderate
+October,Arunachal Pradesh,27.1,24,75,7,60,120,3.5,Moderate
+November,Arunachal Pradesh,27.1,20,80,6,50,110,2.8,Low
+December,Arunachal Pradesh,27.1,16,85,6,60,100,2.2,Low
+January,Assam,26.14,20,85,7,55,100,2.5,Low
+February,Assam,26.14,24,80,7,50,110,3,Moderate
+March,Assam,26.14,28,75,8,45,120,4,Moderate
+April,Assam,26.14,32,70,9,40,130,5,Moderate
+May,Assam,26.14,35,65,10,35,140,5.5,Moderate
+June,Assam,26.14,33,80,9,75,130,5.8,Moderate
+July,Assam,26.14,30,85,8,85,120,5.7,Moderate
+August,Assam,26.14,30,85,8,80,120,5.5,Moderate
+September,Assam,26.14,32,80,8,70,125,5.2,Moderate
+October,Assam,26.14,30,75,8,60,120,4.5,Moderate
+November,Assam,26.14,26,80,7,50,110,3.5,Moderate
+December,Assam,26.14,22,85,7,55,100,2.8,Low
+January,Bihar,25.61,22,78,6,55,75,2.8,Low
+February,Bihar,25.61,27,70,6,50,80,3.5,Moderate
+March,Bihar,25.61,33,60,7,45,90,5,Moderate
+April,Bihar,25.61,40,50,7,40,100,6.5,High
+May,Bihar,25.61,45,40,8,30,110,7.8,High
+June,Bihar,25.61,48,60,10,70,120,6.5,High
+July,Bihar,25.61,35,80,9,85,95,5.5,Moderate
+August,Bihar,25.61,34,85,8,80,95,5.3,Moderate
+September,Bihar,25.61,36,75,7,70,100,5.6,Moderate
+October,Bihar,25.61,35,60,6,50,90,4.5,Moderate
+November,Bihar,25.61,30,50,5,40,85,3.2,Moderate
+December,Bihar,25.61,25,55,5,45,80,2.5,Low
+January,Chhattisgarh,21.25,28,75,7,50,85,3,Moderate
+February,Chhattisgarh,21.25,32,70,7,45,95,3.5,Moderate
+March,Chhattisgarh,21.25,36,65,8,40,105,5,Moderate
+April,Chhattisgarh,21.25,40,60,9,35,115,6,High
+May,Chhattisgarh,21.25,45,55,10,30,125,6.8,High
+June,Chhattisgarh,21.25,42,70,9,65,115,5.5,Moderate
+July,Chhattisgarh,21.25,38,80,8,85,105,5,Moderate
+August,Chhattisgarh,21.25,37,80,8,80,105,4.8,Moderate
+September,Chhattisgarh,21.25,39,75,8,70,110,5,Moderate
+October,Chhattisgarh,21.25,36,70,7,55,105,4.5,Moderate
+November,Chhattisgarh,21.25,32,65,7,45,95,3.5,Moderate
+December,Chhattisgarh,21.25,28,70,7,50,85,3,Moderate
+January,Goa,15.49,28,80,10,25,90,4.5,Moderate
+February,Goa,15.49,30,75,10,20,95,5,Moderate
+March,Goa,15.49,32,70,11,25,100,6,High
+April,Goa,15.49,34,65,12,30,110,6.5,High
+May,Goa,15.49,36,60,12,35,120,7,High
+June,Goa,15.49,34,75,12,70,110,6,High
+July,Goa,15.49,32,85,10,85,100,5.5,Moderate
+August,Goa,15.49,32,85,10,80,100,5.3,Moderate
+September,Goa,15.49,33,80,10,70,105,5.6,Moderate
+October,Goa,15.49,32,75,10,55,100,5,Moderate
+November,Goa,15.49,30,70,10,35,95,4.5,Moderate
+December,Goa,15.49,28,75,10,25,90,4,Moderate
+January,Gujarat,23.22,25,70,8,30,100,5,Moderate
+February,Gujarat,23.22,28,65,8,25,110,5.5,Moderate
+March,Gujarat,23.22,33,60,9,20,120,6.5,High
+April,Gujarat,23.22,38,55,10,15,130,7.5,High
+May,Gujarat,23.22,45,50,12,20,140,8,High
+June,Gujarat,23.22,42,65,10,60,130,6.5,High
+July,Gujarat,23.22,38,80,9,85,115,5.5,Moderate
+August,Gujarat,23.22,37,80,8,80,110,5.3,Moderate
+September,Gujarat,23.22,39,75,8,70,115,5.8,Moderate
+October,Gujarat,23.22,36,70,8,50,110,5,Moderate
+November,Gujarat,23.22,30,65,8,35,105,4.5,Moderate
+December,Gujarat,23.22,25,70,8,30,100,4,Moderate
+January,Haryana,30.74,14,60,5,50,110,3,Moderate
+February,Haryana,30.74,18,50,5,40,120,3.5,Moderate
+March,Haryana,30.74,25,40,6,35,140,5,Moderate
+April,Haryana,30.74,34,35,7,25,160,6.5,High
+May,Haryana,30.74,45,30,8,20,180,7.8,High
+June,Haryana,30.74,42,50,10,60,200,6.5,High
+July,Haryana,30.74,38,80,8,85,150,5.8,Moderate
+August,Haryana,30.74,36,85,7,80,150,5.6,Moderate
+September,Haryana,30.74,37,75,7,70,160,5.8,Moderate
+October,Haryana,30.74,32,60,6,50,140,5,Moderate
+November,Haryana,30.74,25,55,5,40,120,3.5,Moderate
+December,Haryana,30.74,18,60,5,50,110,3,Moderate
+January,Himachal Pradesh,31.1,10,75,4,60,120,2.5,Low
+February,Himachal Pradesh,31.1,12,70,4,50,130,3,Moderate
+March,Himachal Pradesh,31.1,18,65,5,40,150,4,Moderate
+April,Himachal Pradesh,31.1,25,60,6,30,170,5,Moderate
+May,Himachal Pradesh,31.1,35,55,7,20,190,6,High
+June,Himachal Pradesh,31.1,32,70,7,70,170,5.5,Moderate
+July,Himachal Pradesh,31.1,28,80,6,85,150,5,Moderate
+August,Himachal Pradesh,31.1,26,85,6,80,150,4.8,Moderate
+September,Himachal Pradesh,31.1,28,75,6,70,160,5,Moderate
+October,Himachal Pradesh,31.1,22,65,5,55,140,4.5,Moderate
+November,Himachal Pradesh,31.1,16,60,5,40,120,3,Moderate
+December,Himachal Pradesh,31.1,10,70,4,60,110,2.5,Low
+January,Jharkhand,23.36,20,75,6,50,90,2.8,Low
+February,Jharkhand,23.36,25,70,6,45,100,3.5,Moderate
+March,Jharkhand,23.36,30,65,7,40,110,5,Moderate
+April,Jharkhand,23.36,35,60,8,35,120,6,High
+May,Jharkhand,23.36,40,55,9,30,130,6.8,High
+June,Jharkhand,23.36,38,70,8,65,120,5.5,Moderate
+July,Jharkhand,23.36,35,80,8,85,105,5,Moderate
+August,Jharkhand,23.36,34,80,7,80,105,4.8,Moderate
+September,Jharkhand,23.36,36,75,7,70,110,5,Moderate
+October,Jharkhand,23.36,34,65,7,55,105,4.5,Moderate
+November,Jharkhand,23.36,30,60,6,40,100,3.5,Moderate
+December,Jharkhand,23.36,25,65,6,50,90,3,Moderate
+January,Karnataka,12.97,28,70,8,25,90,4.5,Moderate
+February,Karnataka,12.97,30,65,8,20,95,5,Moderate
+March,Karnataka,12.97,32,60,9,20,105,6,High
+April,Karnataka,12.97,35,55,10,25,115,6.5,High
+May,Karnataka,12.97,36,50,10,30,125,7,High
+June,Karnataka,12.97,34,70,9,65,115,6,High
+July,Karnataka,12.97,32,80,8,85,105,5.5,Moderate
+August,Karnataka,12.97,32,80,8,80,105,5.3,Moderate
+September,Karnataka,12.97,33,75,8,70,110,5.6,Moderate
+October,Karnataka,12.97,32,70,8,55,105,5,Moderate
+November,Karnataka,12.97,30,65,8,40,100,4.5,Moderate
+December,Karnataka,12.97,28,70,8,25,90,4,Moderate
+January,Kerala,8.5,28,85,10,40,85,4.5,Moderate
+February,Kerala,8.5,30,80,10,35,90,5,Moderate
+March,Kerala,8.5,32,75,10,30,100,6,High
+April,Kerala,8.5,34,70,11,25,110,6.5,High
+May,Kerala,8.5,36,65,12,30,120,7,High
+June,Kerala,8.5,34,80,11,70,110,6,High
+July,Kerala,8.5,32,85,10,85,100,5.5,Moderate
+August,Kerala,8.5,32,85,10,80,100,5.3,Moderate
+September,Kerala,8.5,33,80,10,70,105,5.6,Moderate
+October,Kerala,8.5,32,75,10,55,100,5,Moderate
+November,Kerala,8.5,30,70,10,35,95,4.5,Moderate
+December,Kerala,8.5,28,75,10,40,90,4,Moderate
+January,Madhya Pradesh,23.25,20,70,7,50,95,3,Moderate
+February,Madhya Pradesh,23.25,25,65,7,45,105,3.5,Moderate
+March,Madhya Pradesh,23.25,30,60,8,40,115,5,Moderate
+April,Madhya Pradesh,23.25,35,55,9,35,125,6,High
+May,Madhya Pradesh,23.25,40,50,10,30,135,6.8,High
+June,Madhya Pradesh,23.25,38,65,9,65,125,5.5,Moderate
+July,Madhya Pradesh,23.25,35,80,8,85,110,5,Moderate
+August,Madhya Pradesh,23.25,34,80,8,80,110,4.8,Moderate
+September,Madhya Pradesh,23.25,36,75,7,70,115,5,Moderate
+October,Madhya Pradesh,23.25,34,70,7,55,110,4.5,Moderate
+November,Madhya Pradesh,23.25,30,65,7,40,105,3.5,Moderate
+December,Madhya Pradesh,23.25,25,70,7,50,95,3,Moderate
+January,Maharashtra,19.07,25,70,8,30,100,4.5,Moderate
+February,Maharashtra,19.07,28,65,8,25,110,5,Moderate
+March,Maharashtra,19.07,33,60,9,20,120,6,High
+April,Maharashtra,19.07,38,55,10,20,130,6.5,High
+May,Maharashtra,19.07,42,50,12,25,140,7,High
+June,Maharashtra,19.07,38,70,10,65,130,6,High
+July,Maharashtra,19.07,35,80,9,85,115,5.5,Moderate
+August,Maharashtra,19.07,34,80,8,80,110,5.3,Moderate
+September,Maharashtra,19.07,36,75,8,70,115,5.6,Moderate
+October,Maharashtra,19.07,34,70,8,50,110,5,Moderate
+November,Maharashtra,19.07,30,65,8,35,105,4.5,Moderate
+December,Maharashtra,19.07,25,70,8,30,100,4,Moderate
+January,Manipur,24.82,15,85,6,60,95,2.2,Low
+February,Manipur,24.82,18,80,6,55,105,2.5,Low
+March,Manipur,24.82,22,75,7,45,115,3.2,Moderate
+April,Manipur,24.82,28,70,8,40,125,4,Moderate
+May,Manipur,24.82,32,65,9,35,135,5,Moderate
+June,Manipur,24.82,30,80,8,70,125,5.3,Moderate
+July,Manipur,24.82,27,85,7,85,115,5,Moderate
+August,Manipur,24.82,26,85,7,80,115,4.8,Moderate
+September,Manipur,24.82,28,80,7,70,120,5,Moderate
+October,Manipur,24.82,26,75,6,55,115,4.2,Moderate
+November,Manipur,24.82,22,70,6,45,105,3,Moderate
+December,Manipur,24.82,18,75,6,60,95,2.5,Low
+January,Meghalaya,25.57,15,85,6,65,95,2,Low
+February,Meghalaya,25.57,18,80,6,60,105,2.2,Low
+March,Meghalaya,25.57,22,75,7,50,115,3,Moderate
+April,Meghalaya,25.57,25,70,8,45,125,4,Moderate
+May,Meghalaya,25.57,28,65,9,40,135,5,Moderate
+June,Meghalaya,25.57,26,80,8,75,125,5.2,Moderate
+July,Meghalaya,25.57,24,85,7,85,115,5,Moderate
+August,Meghalaya,25.57,24,85,7,80,115,4.8,Moderate
+September,Meghalaya,25.57,26,80,7,70,120,4.9,Moderate
+October,Meghalaya,25.57,25,75,6,60,115,4,Moderate
+November,Meghalaya,25.57,22,70,6,50,105,2.8,Low
+December,Meghalaya,25.57,18,75,6,65,95,2.2,Low
+January,Mizoram,23.73,18,85,6,60,95,2,Low
+February,Mizoram,23.73,20,80,6,55,105,2.3,Low
+March,Mizoram,23.73,24,75,7,50,115,3,Moderate
+April,Mizoram,23.73,28,70,8,45,125,4,Moderate
+May,Mizoram,23.73,32,65,9,40,135,5,Moderate
+June,Mizoram,23.73,30,80,8,75,125,5.2,Moderate
+July,Mizoram,23.73,27,85,7,85,115,5,Moderate
+August,Mizoram,23.73,26,85,7,80,115,4.8,Moderate
+September,Mizoram,23.73,28,80,7,70,120,5,Moderate
+October,Mizoram,23.73,26,75,6,55,115,4.2,Moderate
+November,Mizoram,23.73,22,70,6,50,105,3,Moderate
+December,Mizoram,23.73,18,75,6,60,95,2.5,Low
+January,Nagaland,25.67,15,85,6,60,95,2,Low
+February,Nagaland,25.67,18,80,6,55,105,2.3,Low
+March,Nagaland,25.67,22,75,7,50,115,3,Moderate
+April,Nagaland,25.67,25,70,8,45,125,4,Moderate
+May,Nagaland,25.67,28,65,9,40,135,5,Moderate
+June,Nagaland,25.67,26,80,8,75,125,5.2,Moderate
+July,Nagaland,25.67,24,85,7,85,115,5,Moderate
+August,Nagaland,25.67,24,85,7,80,115,4.8,Moderate
+September,Nagaland,25.67,26,80,7,70,120,5,Moderate
+October,Nagaland,25.67,25,75,6,60,115,4.2,Moderate
+November,Nagaland,25.67,22,70,6,50,105,3,Moderate
+December,Nagaland,25.67,18,75,6,60,95,2.5,Low
+January,Odisha,20.27,25,80,7,40,90,3,Moderate
+February,Odisha,20.27,28,75,7,35,100,3.5,Moderate
+March,Odisha,20.27,32,70,8,30,110,5,Moderate
+April,Odisha,20.27,36,65,9,25,120,6,High
+May,Odisha,20.27,40,60,10,30,130,6.8,High
+June,Odisha,20.27,38,75,9,65,120,5.5,Moderate
+July,Odisha,20.27,35,80,8,85,105,5,Moderate
+August,Odisha,20.27,34,80,8,80,105,4.8,Moderate
+September,Odisha,20.27,36,75,7,70,110,5,Moderate
+October,Odisha,20.27,34,70,7,55,105,4.5,Moderate
+November,Odisha,20.27,30,65,7,40,100,3.5,Moderate
+December,Odisha,20.27,25,70,7,40,90,3,Moderate
+January,Punjab,30.74,14,60,5,50,110,3,Moderate
+February,Punjab,30.74,18,50,5,40,120,3.5,Moderate
+March,Punjab,30.74,25,40,6,35,140,5,Moderate
+April,Punjab,30.74,34,35,7,25,160,6.5,High
+May,Punjab,30.74,45,30,8,20,180,7.8,High
+June,Punjab,30.74,42,50,10,60,200,6.5,High
+July,Punjab,30.74,38,80,8,85,150,5.8,Moderate
+August,Punjab,30.74,36,85,7,80,150,5.6,Moderate
+September,Punjab,30.74,37,75,7,70,160,5.8,Moderate
+October,Punjab,30.74,32,60,6,50,140,5,Moderate
+November,Punjab,30.74,25,55,5,40,120,3.5,Moderate
+December,Punjab,30.74,18,60,5,50,110,3,Moderate
+January,Rajasthan,26.92,15,55,6,35,120,3.5,Moderate
+February,Rajasthan,26.92,20,50,6,30,130,4,Moderate
+March,Rajasthan,26.92,28,45,7,25,150,5.5,Moderate
+April,Rajasthan,26.92,38,35,8,20,170,6.8,High
+May,Rajasthan,26.92,48,30,9,15,190,8,High
+June,Rajasthan,26.92,42,50,8,60,170,6.5,High
+July,Rajasthan,26.92,35,75,7,85,150,5.5,Moderate
+August,Rajasthan,26.92,34,75,7,80,150,5.3,Moderate
+September,Rajasthan,26.92,36,70,7,70,160,5.6,Moderate
+October,Rajasthan,26.92,34,60,6,50,140,5,Moderate
+November,Rajasthan,26.92,28,55,6,40,120,4,Moderate
+December,Rajasthan,26.92,20,60,6,35,110,3.5,Moderate
+January,Sikkim,27.33,12,85,5,55,110,2,Low
+February,Sikkim,27.33,15,80,5,50,120,2.3,Low
+March,Sikkim,27.33,20,75,6,45,140,3,Moderate
+April,Sikkim,27.33,25,70,6,40,160,4,Moderate
+May,Sikkim,27.33,28,65,7,35,180,5,Moderate
+June,Sikkim,27.33,25,80,7,70,160,5.2,Moderate
+July,Sikkim,27.33,22,85,6,85,140,5,Moderate
+August,Sikkim,27.33,22,85,6,80,140,4.8,Moderate
+September,Sikkim,27.33,25,80,6,70,150,5,Moderate
+October,Sikkim,27.33,24,75,5,60,140,4.2,Moderate
+November,Sikkim,27.33,20,70,5,50,120,3,Moderate
+December,Sikkim,27.33,15,75,5,55,110,2.5,Low
+January,Tamil Nadu,13.08,28,70,9,30,95,4.5,Moderate
+February,Tamil Nadu,13.08,30,65,9,25,100,5,Moderate
+March,Tamil Nadu,13.08,33,60,10,25,110,6,High
+April,Tamil Nadu,13.08,36,55,11,20,120,6.5,High
+May,Tamil Nadu,13.08,38,50,12,25,130,7,High
+June,Tamil Nadu,13.08,35,70,10,65,115,6,High
+July,Tamil Nadu,13.08,32,80,9,85,105,5.5,Moderate
+August,Tamil Nadu,13.08,32,80,9,80,105,5.3,Moderate
+September,Tamil Nadu,13.08,33,75,9,70,110,5.6,Moderate
+October,Tamil Nadu,13.08,32,70,8,55,105,5,Moderate
+November,Tamil Nadu,13.08,30,65,8,40,100,4.5,Moderate
+December,Tamil Nadu,13.08,28,70,8,30,95,4,Moderate
+January,Telangana,17.38,28,70,8,25,95,5,Moderate
+February,Telangana,17.38,30,65,8,20,100,5.5,Moderate
+March,Telangana,17.38,33,60,9,20,110,6.5,High
+April,Telangana,17.38,36,55,10,25,120,7,High
+May,Telangana,17.38,38,50,10,30,130,7.5,High
+June,Telangana,17.38,35,70,9,65,115,6,High
+July,Telangana,17.38,32,80,8,85,105,5.5,Moderate
+August,Telangana,17.38,32,80,8,80,105,5.3,Moderate
+September,Telangana,17.38,33,75,8,70,110,5.6,Moderate
+October,Telangana,17.38,32,70,8,55,105,5,Moderate
+November,Telangana,17.38,30,65,8,40,100,4.5,Moderate
+December,Telangana,17.38,28,70,8,25,95,4,Moderate
+January,Tripura,23.84,18,85,6,60,95,2.8,Low
+February,Tripura,23.84,20,80,6,55,105,3.2,Moderate
+March,Tripura,23.84,24,75,7,50,115,4.5,Moderate
+April,Tripura,23.84,28,70,8,45,125,5.5,Moderate
+May,Tripura,23.84,32,65,9,40,135,6,High
+June,Tripura,23.84,30,80,8,75,125,5.5,Moderate
+July,Tripura,23.84,27,85,7,85,115,5,Moderate
+August,Tripura,23.84,26,85,7,80,115,4.8,Moderate
+September,Tripura,23.84,28,80,7,70,120,5,Moderate
+October,Tripura,23.84,26,75,6,55,115,4.2,Moderate
+November,Tripura,23.84,22,70,6,50,105,3,Moderate
+December,Tripura,23.84,18,75,6,60,95,2.5,Low
+January,Uttar Pradesh,26.85,14,60,5,50,110,3,Moderate
+February,Uttar Pradesh,26.85,18,50,5,40,120,3.5,Moderate
+March,Uttar Pradesh,26.85,25,40,6,35,140,5,Moderate
+April,Uttar Pradesh,26.85,34,35,7,25,160,6.5,High
+May,Uttar Pradesh,26.85,45,30,8,20,180,7.8,High
+June,Uttar Pradesh,26.85,42,50,10,60,200,6.5,High
+July,Uttar Pradesh,26.85,38,80,8,85,150,5.8,Moderate
+August,Uttar Pradesh,26.85,36,85,7,80,150,5.6,Moderate
+September,Uttar Pradesh,26.85,37,75,7,70,160,5.8,Moderate
+October,Uttar Pradesh,26.85,32,60,6,50,140,5,Moderate
+November,Uttar Pradesh,26.85,25,55,5,40,120,3.5,Moderate
+December,Uttar Pradesh,26.85,18,60,5,50,110,3,Moderate
+January,Uttarakhand,30.32,12,70,5,50,110,2.5,Low
+February,Uttarakhand,30.32,15,65,5,45,120,3,Moderate
+March,Uttarakhand,30.32,20,60,6,40,140,4,Moderate
+April,Uttarakhand,30.32,28,55,7,35,160,5,Moderate
+May,Uttarakhand,30.32,35,50,8,30,180,6,High
+June,Uttarakhand,30.32,32,70,7,65,160,5.5,Moderate
+July,Uttarakhand,30.32,28,80,6,85,140,5,Moderate
+August,Uttarakhand,30.32,27,80,6,80,140,4.8,Moderate
+September,Uttarakhand,30.32,30,75,6,70,150,5,Moderate
+October,Uttarakhand,30.32,28,65,6,55,140,4.5,Moderate
+November,Uttarakhand,30.32,22,60,5,45,120,3,Moderate
+December,Uttarakhand,30.32,15,65,5,50,110,2.5,Low
+January,West Bengal,22.57,18,80,7,40,90,3,Moderate
+February,West Bengal,22.57,22,75,7,35,100,3.5,Moderate
+March,West Bengal,22.57,28,70,8,30,110,5,Moderate
+April,West Bengal,22.57,33,65,9,25,120,6,High
+May,West Bengal,22.57,38,60,10,30,130,6.8,High
+June,West Bengal,22.57,35,75,9,65,120,5.5,Moderate
+July,West Bengal,22.57,32,80,8,85,105,5,Moderate
+August,West Bengal,22.57,32,80,8,80,105,4.8,Moderate
+September,West Bengal,22.57,34,75,8,70,110,5,Moderate
+October,West Bengal,22.57,32,70,7,55,105,4.5,Moderate
+November,West Bengal,22.57,28,65,7,40,100,3.5,Moderate
+December,West Bengal,22.57,22,70,7,40,90,3,Moderate
